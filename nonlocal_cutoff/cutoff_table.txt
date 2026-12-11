@@ -1,0 +1,8 @@
+case                               blocks   E ref (no blocks, fix) E master (blocks)      E fix (blocks)             dF max dsigma max
+optb88_vdw_graphite_c500           yes         -22.884684374175642    -22.884684374175539    -22.884684374175539    0.0e+00    0.0e+00
+optb88_vdw_graphite_c1000          yes         -22.884684285944260    -22.884684285944619    -22.884684285944619    0.0e+00    0.0e+00
+optb88_vdw_h_BN_c500               yes         -25.879550575803794    -25.879550575803801    -25.879550575803801    0.0e+00    0.0e+00
+optb88_vdw_h_BN_c1000              yes         -25.879545115796944    -25.879545115794915    -25.879545115794915    0.0e+00    0.0e+00
+optb88_vdw_MoS2_c500               yes        -177.113238047045343   -177.113238047045314   -177.113238047045314    0.0e+00    0.0e+00
+optb88_vdw_MoS2_c1000              yes        -177.113236409441242   -177.113236409441271   -177.113236409441271    0.0e+00    0.0e+00
+dF max, dsigma max: largest difference of a force component (Ha/bohr) / stress component (bar) between master and fix, both with blocks
